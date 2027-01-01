@@ -445,6 +445,10 @@
     [
       "52fa9144-158c-4e89-b933-1d054ffb7fd5",
       "Igniter"
+    ],
+    [
+      "0e59a595-84c8-447b-8c07-ecac3160cb18",
+      "PSU"
     ]
   ],
   "text_variables": {},
