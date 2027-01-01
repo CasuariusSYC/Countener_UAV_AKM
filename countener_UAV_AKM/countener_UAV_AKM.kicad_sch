@@ -52,7 +52,7 @@
 		)
 	)
 	(sheet
-		(at 163.068 61.214)
+		(at 163.576 61.468)
 		(size 23.876 19.304)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -68,7 +68,7 @@
 		)
 		(uuid "52fa9144-158c-4e89-b933-1d054ffb7fd5")
 		(property "Sheetname" "Igniter"
-			(at 163.068 60.5024 0)
+			(at 163.576 60.7564 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -79,7 +79,7 @@
 			)
 		)
 		(property "Sheetfile" "Igniter.kicad_sch"
-			(at 163.068 81.1026 0)
+			(at 163.576 81.3566 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -139,6 +139,52 @@
 			(project "countener_UAV_AKM"
 				(path "/8cc3ca3c-f80d-4819-9c48-d6b0e43aec18"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 125.73 89.662)
+		(size 24.13 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d96e448a-7cf8-4dd8-897a-666a9282055a")
+		(property "Sheetname" "BMP"
+			(at 125.73 88.9504 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "BMP.kicad_sch"
+			(at 125.73 108.0266 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "countener_UAV_AKM"
+				(path "/8cc3ca3c-f80d-4819-9c48-d6b0e43aec18"
+					(page "5")
 				)
 			)
 		)
