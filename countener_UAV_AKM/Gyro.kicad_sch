@@ -362,4 +362,93 @@
 			)
 		)
 	)
+	(symbol
+		(lib_id "Connector:Conn_01x04_Socket")
+		(at 182.88 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a2785353-581d-49c0-aaa5-1f40858af310")
+		(property "Reference" "J14"
+			(at 184.15 72.3899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x04_Socket"
+			(at 184.15 74.9299 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
+			(at 182.88 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 182.88 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4778d3a4-6dd6-4d7f-a8da-127367611780")
+		)
+		(pin "3"
+			(uuid "746e0912-7450-43c6-831e-0ba184ca07eb")
+		)
+		(pin "4"
+			(uuid "cb9e3a90-62f9-47c1-a436-bb2c73440643")
+		)
+		(pin "1"
+			(uuid "dfe92059-f2ca-4ac6-97d0-3a242a44ca0a")
+		)
+		(instances
+			(project "countener_UAV_AKM"
+				(path "/8cc3ca3c-f80d-4819-9c48-d6b0e43aec18/5b16e522-68ee-4985-8814-cebbd759b756"
+					(reference "J14")
+					(unit 1)
+				)
+			)
+		)
+	)
 )
