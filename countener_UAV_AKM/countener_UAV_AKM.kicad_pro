@@ -430,7 +430,7 @@
         "uuid": "8cc3ca3c-f80d-4819-9c48-d6b0e43aec18"
       }
     ],
-    "used_designators": "#PWR1-2,U1",
+    "used_designators": "#PWR1-5,Q1,R1-2,U1",
     "variants": []
   },
   "sheets": [
@@ -453,6 +453,10 @@
     [
       "d96e448a-7cf8-4dd8-897a-666a9282055a",
       "BMP"
+    ],
+    [
+      "5b16e522-68ee-4985-8814-cebbd759b756",
+      "Gyro"
     ]
   ],
   "text_variables": {},

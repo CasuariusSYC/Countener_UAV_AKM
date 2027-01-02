@@ -98,6 +98,52 @@
 		)
 	)
 	(sheet
+		(at 163.576 89.154)
+		(size 23.368 18.542)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5b16e522-68ee-4985-8814-cebbd759b756")
+		(property "Sheetname" "Gyro"
+			(at 163.576 88.4424 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Gyro.kicad_sch"
+			(at 163.576 108.2806 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "countener_UAV_AKM"
+				(path "/8cc3ca3c-f80d-4819-9c48-d6b0e43aec18"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 125.476 60.706)
 		(size 23.622 19.05)
 		(exclude_from_sim no)
