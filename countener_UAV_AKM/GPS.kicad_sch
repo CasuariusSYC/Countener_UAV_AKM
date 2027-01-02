@@ -2,8 +2,8 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "ed05f1f3-90e5-4aa6-b2d4-6d19ad79257d")
-	(paper "A4")
+	(uuid "17722409-7664-4ad5-9d08-7a1569372ef3")
+	(paper "A5")
 	(lib_symbols
 		(symbol "Connector:Conn_01x04_Socket"
 			(pin_names
@@ -529,7 +529,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 77.47) (xy 167.64 77.47)
+			(xy 180.34 58.42) (xy 182.88 58.42)
 		)
 		(stroke
 			(width 0)
@@ -539,7 +539,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 74.93) (xy 167.64 74.93)
+			(xy 180.34 55.88) (xy 182.88 55.88)
 		)
 		(stroke
 			(width 0)
@@ -547,9 +547,29 @@
 		)
 		(uuid "cf88502d-78d2-44bc-b19a-7fddd9448c88")
 	)
+	(label "RX"
+		(at 180.34 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5de1ffb7-a17f-407e-94ef-a7b94cf4e6b0")
+	)
+	(label "TX"
+		(at 180.34 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "919a511d-75cf-494b-a076-444e52cf5c54")
+	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Socket")
-		(at 172.72 74.93 0)
+		(at 187.96 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -560,7 +580,7 @@
 		(fields_autoplaced yes)
 		(uuid "306e2e27-f70a-4ba1-9819-0a8327b3a181")
 		(property "Reference" "J1"
-			(at 173.99 74.9299 0)
+			(at 189.23 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -571,7 +591,8 @@
 			)
 		)
 		(property "Value" "Conn_01x04_Socket"
-			(at 173.99 77.4699 0)
+			(at 189.23 58.4199 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -582,7 +603,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_XA_B04B-XASK-1_1x04_P2.50mm_Vertical"
-			(at 172.72 74.93 0)
+			(at 187.96 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -593,7 +614,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.72 74.93 0)
+			(at 187.96 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -604,7 +625,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 172.72 74.93 0)
+			(at 187.96 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -637,7 +658,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 167.64 80.01 0)
+		(at 182.88 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -648,7 +669,7 @@
 		(fields_autoplaced yes)
 		(uuid "98cdb967-14be-46c7-aad0-83bfcf270dae")
 		(property "Reference" "#PWR06"
-			(at 167.64 86.36 0)
+			(at 182.88 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -659,7 +680,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 167.64 85.09 0)
+			(at 182.88 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -669,7 +690,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 167.64 80.01 0)
+			(at 182.88 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -680,7 +701,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 167.64 80.01 0)
+			(at 182.88 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -691,7 +712,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 167.64 80.01 0)
+			(at 182.88 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -715,7 +736,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 167.64 72.39 0)
+		(at 182.88 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -726,7 +747,7 @@
 		(fields_autoplaced yes)
 		(uuid "9eabcb27-e766-42e2-8953-24020b68db8b")
 		(property "Reference" "#PWR07"
-			(at 167.64 76.2 0)
+			(at 182.88 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -737,7 +758,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 167.64 67.31 0)
+			(at 182.88 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -747,7 +768,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 167.64 72.39 0)
+			(at 182.88 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -758,7 +779,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 167.64 72.39 0)
+			(at 182.88 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -769,7 +790,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 167.64 72.39 0)
+			(at 182.88 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
