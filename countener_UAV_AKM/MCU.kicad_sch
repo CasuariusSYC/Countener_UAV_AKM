@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "2412ee91-5037-4f52-98b2-d32abf4b7bfa")
+	(uuid "3f62dfd2-ace4-4097-8aa7-d5205b07115e")
 	(paper "A4")
 	(lib_symbols
 		(symbol "ESP32-C3_SUPERMINI_TH:ESP32-C3_SUPERMINI_TH"

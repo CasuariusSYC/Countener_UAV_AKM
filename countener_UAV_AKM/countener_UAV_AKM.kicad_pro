@@ -457,6 +457,10 @@
     [
       "5b16e522-68ee-4985-8814-cebbd759b756",
       "Gyro"
+    ],
+    [
+      "d8b9b44e-b668-4564-ae30-cb76e641f7ed",
+      "GPS"
     ]
   ],
   "text_variables": {},

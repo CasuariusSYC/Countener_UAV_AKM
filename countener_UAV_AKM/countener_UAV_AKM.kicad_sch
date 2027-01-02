@@ -6,7 +6,7 @@
 	(paper "A4")
 	(lib_symbols)
 	(sheet
-		(at 93.472 62.992)
+		(at 99.06 72.898)
 		(size 23.368 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -22,7 +22,7 @@
 		)
 		(uuid "0e59a595-84c8-447b-8c07-ecac3160cb18")
 		(property "Sheetname" "PSU"
-			(at 93.472 62.2804 0)
+			(at 99.06 72.1864 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33,7 +33,7 @@
 			)
 		)
 		(property "Sheetfile" "PSU.kicad_sch"
-			(at 93.472 78.8166 0)
+			(at 99.06 88.7226 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52,7 +52,7 @@
 		)
 	)
 	(sheet
-		(at 163.576 61.468)
+		(at 163.83 59.69)
 		(size 23.876 19.304)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -68,7 +68,7 @@
 		)
 		(uuid "52fa9144-158c-4e89-b933-1d054ffb7fd5")
 		(property "Sheetname" "Igniter"
-			(at 163.576 60.7564 0)
+			(at 163.83 58.9784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -79,7 +79,7 @@
 			)
 		)
 		(property "Sheetfile" "Igniter.kicad_sch"
-			(at 163.576 81.3566 0)
+			(at 163.83 79.5786 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -98,7 +98,7 @@
 		)
 	)
 	(sheet
-		(at 163.576 89.154)
+		(at 163.83 87.376)
 		(size 23.368 18.542)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -114,7 +114,7 @@
 		)
 		(uuid "5b16e522-68ee-4985-8814-cebbd759b756")
 		(property "Sheetname" "Gyro"
-			(at 163.576 88.4424 0)
+			(at 163.83 86.6644 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -125,7 +125,7 @@
 			)
 		)
 		(property "Sheetfile" "Gyro.kicad_sch"
-			(at 163.576 108.2806 0)
+			(at 163.83 106.5026 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -144,7 +144,7 @@
 		)
 	)
 	(sheet
-		(at 125.476 60.706)
+		(at 130.81 71.12)
 		(size 23.622 19.05)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -160,7 +160,7 @@
 		)
 		(uuid "932ebe04-aa6b-4951-8214-285fc8d6ac04")
 		(property "Sheetname" "MCU"
-			(at 125.476 59.9944 0)
+			(at 130.81 70.4084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -171,7 +171,7 @@
 			)
 		)
 		(property "Sheetfile" "MCU.kicad_sch"
-			(at 125.476 80.3406 0)
+			(at 130.81 90.7546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -190,7 +190,53 @@
 		)
 	)
 	(sheet
-		(at 125.73 89.662)
+		(at 135.128 36.322)
+		(size 24.638 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d8b9b44e-b668-4564-ae30-cb76e641f7ed")
+		(property "Sheetname" "GPS"
+			(at 135.128 35.6104 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "GPS.kicad_sch"
+			(at 135.128 54.6866 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "countener_UAV_AKM"
+				(path "/8cc3ca3c-f80d-4819-9c48-d6b0e43aec18"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 136.144 107.95)
 		(size 24.13 17.78)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -206,7 +252,7 @@
 		)
 		(uuid "d96e448a-7cf8-4dd8-897a-666a9282055a")
 		(property "Sheetname" "BMP"
-			(at 125.73 88.9504 0)
+			(at 136.144 107.2384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -217,7 +263,7 @@
 			)
 		)
 		(property "Sheetfile" "BMP.kicad_sch"
-			(at 125.73 108.0266 0)
+			(at 136.144 126.3146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
