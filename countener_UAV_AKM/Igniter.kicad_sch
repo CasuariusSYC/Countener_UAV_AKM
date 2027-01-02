@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "427967cc-e693-45af-9e93-fa289d6a0e96")
+	(uuid "c214149a-7a4c-42f8-98bc-86649ecaf094")
 	(paper "A5")
 	(lib_symbols
 		(symbol "Device:R"
@@ -715,14 +715,14 @@
 		)
 	)
 	(junction
-		(at 71.12 58.42)
+		(at 102.87 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "47fe1ee4-699f-40a5-89c2-3fa3b360adbb")
 	)
 	(wire
 		(pts
-			(xy 54.61 58.42) (xy 62.23 58.42)
+			(xy 86.36 58.42) (xy 93.98 58.42)
 		)
 		(stroke
 			(width 0)
@@ -732,7 +732,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 58.42) (xy 72.39 58.42)
+			(xy 102.87 58.42) (xy 104.14 58.42)
 		)
 		(stroke
 			(width 0)
@@ -742,7 +742,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 58.42) (xy 71.12 59.69)
+			(xy 102.87 58.42) (xy 102.87 59.69)
 		)
 		(stroke
 			(width 0)
@@ -752,7 +752,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 58.42) (xy 71.12 58.42)
+			(xy 101.6 58.42) (xy 102.87 58.42)
 		)
 		(stroke
 			(width 0)
@@ -761,7 +761,7 @@
 		(uuid "e6cfaea8-59e5-427b-b52b-d91ceea1c4c1")
 	)
 	(label "Igniter"
-		(at 54.61 58.42 0)
+		(at 86.36 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -772,7 +772,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 71.12 63.5 0)
+		(at 102.87 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -782,7 +782,7 @@
 		(dnp no)
 		(uuid "043d1963-90c2-484e-b8a6-f4662dc3164e")
 		(property "Reference" "R2"
-			(at 72.898 63.246 0)
+			(at 104.648 63.246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -793,7 +793,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 72.898 65.786 0)
+			(at 104.648 65.786 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -804,7 +804,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 69.342 63.5 90)
+			(at 101.092 63.5 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -815,7 +815,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 63.5 0)
+			(at 102.87 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -826,7 +826,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 71.12 63.5 0)
+			(at 102.87 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -853,7 +853,7 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 80.01 53.34 0)
+		(at 111.76 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -864,7 +864,7 @@
 		(fields_autoplaced yes)
 		(uuid "0cbd0170-94e2-49d8-a805-939a63cfe6aa")
 		(property "Reference" "#PWR03"
-			(at 80.01 57.15 0)
+			(at 111.76 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -875,7 +875,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 80.01 48.26 0)
+			(at 111.76 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -885,7 +885,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 53.34 0)
+			(at 111.76 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -896,7 +896,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 53.34 0)
+			(at 111.76 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -907,7 +907,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 80.01 53.34 0)
+			(at 111.76 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -931,7 +931,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 80.01 63.5 0)
+		(at 111.76 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -942,7 +942,7 @@
 		(fields_autoplaced yes)
 		(uuid "6ef76702-2c4c-4b10-b792-f33da1168fa5")
 		(property "Reference" "#PWR05"
-			(at 80.01 69.85 0)
+			(at 111.76 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -953,7 +953,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 80.01 68.58 0)
+			(at 111.76 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -963,7 +963,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 63.5 0)
+			(at 111.76 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -974,7 +974,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 63.5 0)
+			(at 111.76 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -985,7 +985,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 80.01 63.5 0)
+			(at 111.76 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1009,7 +1009,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 71.12 67.31 0)
+		(at 102.87 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1020,7 +1020,7 @@
 		(fields_autoplaced yes)
 		(uuid "c5fe547e-a53d-4ca1-9281-8a498eaa8670")
 		(property "Reference" "#PWR04"
-			(at 71.12 73.66 0)
+			(at 102.87 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1031,7 +1031,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 71.12 72.39 0)
+			(at 102.87 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1041,7 +1041,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 71.12 67.31 0)
+			(at 102.87 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1052,7 +1052,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 67.31 0)
+			(at 102.87 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1063,7 +1063,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 71.12 67.31 0)
+			(at 102.87 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1087,7 +1087,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 66.04 58.42 90)
+		(at 97.79 58.42 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1097,7 +1097,7 @@
 		(dnp no)
 		(uuid "de72532c-f729-4d76-bf44-130a04875261")
 		(property "Reference" "R1"
-			(at 66.294 52.832 90)
+			(at 98.044 52.832 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1107,7 +1107,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 66.294 55.372 90)
+			(at 98.044 55.372 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1117,7 +1117,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 66.04 60.198 90)
+			(at 97.79 60.198 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1128,7 +1128,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 58.42 0)
+			(at 97.79 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1139,7 +1139,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 66.04 58.42 0)
+			(at 97.79 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1166,7 +1166,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:IRLZ44N")
-		(at 77.47 58.42 0)
+		(at 109.22 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1177,7 +1177,7 @@
 		(fields_autoplaced yes)
 		(uuid "e09f98e2-b9d4-4f6a-ad35-6dfac21f77f2")
 		(property "Reference" "Q1"
-			(at 83.82 57.1499 0)
+			(at 115.57 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1188,7 +1188,7 @@
 			)
 		)
 		(property "Value" "IRLZ44N"
-			(at 83.82 59.6899 0)
+			(at 115.57 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1199,7 +1199,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 82.55 60.325 0)
+			(at 114.3 60.325 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1212,7 +1212,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.irf.com/product-info/datasheets/data/irlz44n.pdf"
-			(at 82.55 62.23 0)
+			(at 114.3 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1224,7 +1224,7 @@
 			)
 		)
 		(property "Description" "47A Id, 55V Vds, 22mOhm Rds Single N-Channel HEXFET Power MOSFET, TO-220AB"
-			(at 77.47 58.42 0)
+			(at 109.22 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
